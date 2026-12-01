@@ -1,7 +1,7 @@
 # Paradise Ranch website — high-performance hospitality site
 
 > **Showcase repository.** The source code is private; this page documents the project.
-> Built by [Roderick Specter](https://github.com/rodcoding123).
+> Built by [Rodrigo Specter](https://github.com/rodcoding123).
 
 A full rebuild of the website for Paradise Ranch, a boutique chalet property in Chapada dos Veadeiros, Brazil (a UNESCO World Heritage region). The old WordPress site was replaced by a fast, bilingual static site with careful SEO migration.
 
@@ -41,4 +41,4 @@ A full rebuild of the website for Paradise Ranch, a boutique chalet property in 
 
 ---
 
-Reach me through my [GitHub profile](https://github.com/rodcoding123) or Upwork.
+New projects go through **[Outfight](https://outfight.studio)**: [outfight.studio](https://outfight.studio) · rod@outfight.studio
